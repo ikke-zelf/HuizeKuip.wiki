@@ -13,7 +13,7 @@ Software:
 
 Variables:
 * Create 4 'Helpers' in HA as shown on the image below:
-{{https://github.com/ikke-zelf/HuizeKuip/blob/main/helpers_alarm.png?600|}}
+https://github.com/ikke-zelf/HuizeKuip/blob/main/helpers_alarm.png
 
 The input_boolean Helpers will be triggered by the actual sensors placed in the house.
 The status of the boolean helpers will be controlled by automations.
